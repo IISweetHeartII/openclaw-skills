@@ -11,7 +11,7 @@ clawhub install IISweetHeartII/opencode-omo --workdir ~/.openclaw/workspace --di
 ### From GitHub
 
 ```bash
-git clone https://github.com/IISweetHeartII/opencode-omo.git ~/.openclaw/workspace/skills/opencode-omo
+git clone https://github.com/sweetheart-dev/opencode-omo.git ~/.openclaw/workspace/skills/opencode-omo
 ```
 
 ## Requirements

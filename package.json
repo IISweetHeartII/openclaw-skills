@@ -2,10 +2,10 @@
   "name": "opencode-omo",
   "version": "0.3.0",
   "description": "Turn coding requests into completed work in OpenCode using Sisyphus-first workflows with Prometheus planning and Atlas execution.",
-  "homepage": "https://github.com/IISweetHeartII/opencode-omo",
-  "repository": "https://github.com/IISweetHeartII/opencode-omo",
+  "homepage": "https://github.com/sweetheart-dev/opencode-omo",
+  "repository": "https://github.com/sweetheart-dev/opencode-omo",
   "license": "MIT",
-  "author": "IISweetHeartII (Deokhwan Kim)",
+  "author": "sweetheart-dev (Deokhwan Kim)",
   "keywords": [
     "opencode",
     "oh-my-opencode",

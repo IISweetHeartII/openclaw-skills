@@ -2,7 +2,7 @@
 name: opencode-omo
 version: 0.3.0
 description: Turn coding requests into completed work. Plan with Prometheus, execute with Atlas, and iterate with Sisyphus in OpenCode.
-homepage: https://github.com/IISweetHeartII/opencode-omo
+homepage: https://github.com/sweetheart-dev/opencode-omo
 metadata:
   openclaw:
     emoji: "🧱"
